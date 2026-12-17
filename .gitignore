@@ -14,3 +14,7 @@ secretos.local.ps1
 *.log
 Thumbs.db
 .DS_Store
+
+# Claves SSH de la maquina virtual
+.ssh/
+*.pem
